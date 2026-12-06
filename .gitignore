@@ -1,0 +1,10 @@
+# Ne JAMAIS publier de données de plongée personnelles
+*.zxu
+*.ZXU
+*.zip
+*sauvegarde*.json
+divecloud_*/
+.env
+node_modules/
+Thumbs.db
+.DS_Store
